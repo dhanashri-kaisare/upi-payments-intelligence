@@ -2,7 +2,7 @@
 
 An end-to-end Data Engineering, SQL Analytics, and Guarded Text-to-SQL platform analyzing **38 months (Jun 2023 – Nov 2026)** of official NPCI Unified Payments Interface (UPI) transaction data.
 
-**Live Demo:** [Add your Streamlit Cloud URL here once deployed]
+**Live Demo:** 🚀 https://upi-payments-intelligence-8m6fxpcy5s7wsgf4aoen2b.streamlit.app/
 
 ![Dashboard Screenshot](assets/dashboard.png)
 
