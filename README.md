@@ -42,12 +42,14 @@ NPCI Raw Files (.xlsx / .csv)
 
 ## Text-to-SQL Evaluation Benchmark (`tests/test_questions.py`)
 
+
 Evaluated across **15 domain-specific analytical queries** covering aggregations, year-over-year comparisons, ticket-size calculations, and date-range filtering:
 
 | Metric | Result |
 | :--- | :--- |
 | **Total Test Cases** | 15 |
 | **Passed (Valid SQL + Accurate Result)** | **15 / 15 (100.0%)** |
+![Benchmark Proof](assets/benchmark.png)
 | **Unauthorized Write/DDL Queries Blocked** | 100% |
 
 ---
