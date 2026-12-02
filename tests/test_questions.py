@@ -24,10 +24,10 @@ passed = 0
 for i, q in enumerate(TEST_QUESTIONS, 1):
     try:
         sql, df = ask_upi_data(q)
-        assert not df.empty, "Empty result"
+        assert not df.empty, f"Empty result returned for SQL: {sql}"
         passed += 1
         print(f"[PASS] Q{i}: {q}")
     except Exception as e:
-        print(f"[FAIL] Q{i}: {q} -> {e}")
+        print(f"[FAIL] Q{i}: {q}\n       Reason: {e}")
 
 print(f"\nBenchmark Score: {passed}/{len(TEST_QUESTIONS)} ({passed/len(TEST_QUESTIONS)*100:.1f}%)")
