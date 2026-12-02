@@ -49,8 +49,8 @@ Evaluated across **15 domain-specific analytical queries** covering aggregations
 | :--- | :--- |
 | **Total Test Cases** | 15 |
 | **Passed (Valid SQL + Accurate Result)** | **15 / 15 (100.0%)** |
-![Benchmark Proof](assets/benchmark.png)
 | **Unauthorized Write/DDL Queries Blocked** | 100% |
+![Benchmark Proof](assets/benchmark.png)
 
 ---
 
