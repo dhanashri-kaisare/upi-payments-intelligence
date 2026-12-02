@@ -4,7 +4,7 @@ An end-to-end Data Engineering, SQL Analytics, and Guarded Text-to-SQL platform 
 
 **Live Demo:** [Add your Streamlit Cloud URL here once deployed]
 
-![Dashboard Screenshot](screenshots/dashboard.png)
+![Dashboard Screenshot](assets/dashboard.png)
 
 ---
 
