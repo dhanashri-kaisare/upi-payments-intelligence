@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+duckdb
+sqlalchemy
+psycopg2-binary
+pytest
