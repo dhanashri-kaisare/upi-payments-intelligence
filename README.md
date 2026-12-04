@@ -85,15 +85,6 @@ Evaluated across **15 domain-specific analytical queries** covering aggregations
 | **Unauthorized Write/DDL Queries Blocked** | 100% |
 
 
-Evaluated across **15 domain-specific analytical queries** covering both national monthly trends (`upi_monthly`) and bank-wise reliability (`upi_remitter_banks`), including aggregations, year-over-year comparisons, ticket-size calculations, and date-range filtering:
-
-| Metric | Result |
-| :--- | :--- |
-| **Total Test Cases** | 15 |
-| **Passed (valid, executed, non-empty result)** | **15 / 15 (100.0%)** |
-| **Unauthorized Write/DDL Queries Blocked** | 100% |
-
-
 ---
 
 ## Tech Stack
