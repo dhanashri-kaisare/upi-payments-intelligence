@@ -6,7 +6,9 @@ An end-to-end Data Engineering, SQL Analytics, and Guarded Text-to-SQL platform 
 
 **Live Demo:** 🚀 https://upi-payments-intelligence-8m6fxpcy5s7wsgf4aoen2b.streamlit.app/
 
-![Dashboard Screenshot](assets/dashboard.png)
+![National UPI Trends](assets/national_trends.png)
+![Bank Performance & Technical Decline Heatmap](assets/bank_td_heatmap.png)
+![Guarded Text-to-SQL Analyst](assets/text_to_sql.png)
 
 ---
 
@@ -84,7 +86,6 @@ Evaluated across **15 domain-specific analytical queries** covering aggregations
 | **Passed (valid, executed, non-empty result)** | **15 / 15 (100.0%)** |
 | **Unauthorized Write/DDL Queries Blocked** | 100% |
 
-![Benchmark Proof](assets/benchmark.png)
 
 ---
 
